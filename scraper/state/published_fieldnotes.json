@@ -140,8 +140,9 @@
     152,
     "monsters-multiverse_spectator",
     34,
-    127
+    127,
+    "srd-2024_proficiency_bonus-dont-stack"
   ],
   "used_article_urls": [],
-  "last_system": "dcc"
+  "last_system": "dnd5e"
 }
