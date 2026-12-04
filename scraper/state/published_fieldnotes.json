@@ -143,8 +143,9 @@
     127,
     "srd-2024_proficiency_bonus-dont-stack",
     18,
-    477
+    477,
+    "srd-2024_detect-poison-and-disease"
   ],
   "used_article_urls": [],
-  "last_system": "dcc"
+  "last_system": "dnd5e"
 }
