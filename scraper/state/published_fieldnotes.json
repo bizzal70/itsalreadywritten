@@ -145,8 +145,9 @@
     18,
     477,
     "srd-2024_detect-poison-and-disease",
-    45
+    45,
+    24
   ],
   "used_article_urls": [],
-  "last_system": "shadowdark"
+  "last_system": "dcc"
 }
