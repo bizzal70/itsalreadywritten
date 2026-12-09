@@ -105,7 +105,12 @@
     113,
     150,
     93,
-    80
+    80,
+    "srd-2024_damage-and-healing_dropping-to-zero-hit-points",
+    "srd-2024_proficiency_bonus-dont-stack",
+    "srd-2024_combat_melee-attacks",
+    "srd-2024_exploration_interacting-with-objects",
+    "srd-2024_damage-and-healing_temporary-hit-points"
   ],
-  "last_system": "dcc"
+  "last_system": "dnd5e"
 }
