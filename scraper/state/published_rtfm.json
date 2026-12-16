@@ -110,7 +110,12 @@
     "srd-2024_proficiency_bonus-dont-stack",
     "srd-2024_combat_melee-attacks",
     "srd-2024_exploration_interacting-with-objects",
-    "srd-2024_damage-and-healing_temporary-hit-points"
+    "srd-2024_damage-and-healing_temporary-hit-points",
+    92,
+    103,
+    51,
+    19,
+    34
   ],
-  "last_system": "dnd5e"
+  "last_system": "shadowdark"
 }
