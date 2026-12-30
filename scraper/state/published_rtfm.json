@@ -120,7 +120,12 @@
     244,
     238,
     127,
-    477
+    477,
+    "srd-2024_gray-ooze",
+    "monsters-multiverse_spectator",
+    "srd-2024_steam-mephit",
+    "srd-2024_chuul",
+    "srd-2024_mummy"
   ],
-  "last_system": "dcc"
+  "last_system": "dnd5e"
 }
